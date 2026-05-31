@@ -40,18 +40,23 @@ on mouseUp
    # create API HTML file
    put url ("binfile:" & tSourcePath & slash & "api.html.template") into tTemplate
    put "." & slash & "built_api.js" into tDataPath
+   local tLibraryName, tEntryName, tEntryType
+   put empty into tLibraryName
+   put empty into tEntryName
+   put empty into tEntryType
    put merge(tTemplate) into tTemplate
-   put lf & tab & tab & tab into tTabs
-   put tab & tab & tab & \
-         "// Read goEntryName arguments from URL query parameters" & tTabs & \
-         "// api.html?LibraryName=livecode_script&EntryName=get&EntryType=command" & tTabs & \
-         "const _urlParams = new URLSearchParams(window.location.search);" & tTabs & \
-         "const _arg1 = _urlParams.get('LibraryName') || '';" & tTabs & \
-         "const _arg2 = _urlParams.get('EntryName') || '';" & tTabs & \
-         "const _arg3 = _urlParams.get('EntryType') || '';" & tTabs & \
-         "goEntryName(_arg1, _arg2, _arg3);" into tArgCode
-   put lineoffset("goEntryName('",tTemplate) into tLine
-   put tArgCode into line tLine of tTemplate
+   -- No longer needed, added # based method to file in project
+   --   put lf & tab & tab & tab into tTabs
+   --   put tab & tab & tab & \
+   --         "// Read goEntryName arguments from URL query parameters" & tTabs & \
+   --         "// api.html?LibraryName=livecode_script&EntryName=get&EntryType=command" & tTabs & \
+   --         "const _urlParams = new URLSearchParams(window.location.search);" & tTabs & \
+   --         "const _arg1 = _urlParams.get('LibraryName') || '';" & tTabs & \
+   --         "const _arg2 = _urlParams.get('EntryName') || '';" & tTabs & \
+   --         "const _arg3 = _urlParams.get('EntryType') || '';" & tTabs & \
+   --         "goEntryName(_arg1, _arg2, _arg3);" into tArgCode
+   --   put lineoffset("goEntryName('",tTemplate) into tLine
+   --   put tArgCode into line tLine of tTemplate
    put tTemplate into url ("binfile:" & tDestPath & slash & "api.html")
    
    # create Guide HTML file
