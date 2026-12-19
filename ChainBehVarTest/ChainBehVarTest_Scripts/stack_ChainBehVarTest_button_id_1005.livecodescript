@@ -27,3 +27,14 @@ end setBehavior1Var
 function getBehavior1Var
    return sBehavior1Var
 end getBehavior1Var
+
+command passTest pPassTo
+   put "passTest top" && the short name of this me & lf before field "results"
+   if pPassTo is not empty and the short name of this me is not pPassTo then
+      pass passTest
+   end if
+   if the behavior of this me is not empty then
+      passTest the short name of the behavior of this me
+   end if
+   put "passTest end" && the short name of this me & lf before field "results"
+end passTest
