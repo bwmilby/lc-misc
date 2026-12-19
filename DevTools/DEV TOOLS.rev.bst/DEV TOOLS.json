@@ -486,7 +486,7 @@
          "id":2030,
          "liveResizing":false,
          "name":"DEV TOOLS",
-         "rect":"0,77,919,132",
+         "rect":"919,30,1838,85",
          "shadowColor":"darkgray",
          "style":"palette",
          "title":"Tool Box",

@@ -3,7 +3,7 @@ Script "stack_DEV_TOOLS_button_id_2001"
 /*
 # Name: button "Clean" of card "development tools" of stack "DEV TOOLS"
 # ID:   button id 2001 of card id 1002 of stack "DEV TOOLS"
-# Hash: HDPuOibvOhiyps9nwUkGLA==
+# Hash: 67XrIBAJXwXFpRVURlgNlg==
 */
 
 
@@ -29,8 +29,9 @@ on mouseUp
      //WE STRONGLY SUGGEST HAVING 'SCRIPT COMPILIATION MODE' ENGAGED AT ALL TIMES
      
      
-     answer "Please choose:" with "Indent" or "Clean"
-     put it into tChoice
+     #answer "Please choose:" with "Indent" or "Clean"
+     #put it into tChoice
+     put "Clean" into tChoice
      
      switch tChoice
           case "Indent"
