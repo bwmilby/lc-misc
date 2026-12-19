@@ -1,0 +1,601 @@
+{
+   "#mainstack":"DEV TOOLS",
+   "DEV TOOLS":{
+      "#name":"stack \"DEV TOOLS\"",
+      "#substacks":"",
+      "backgroundIDs":"",
+      "cardIDs":1002,
+      "childcontrols":{
+         "1002":{
+            "#name":"card \"development tools\"",
+            "childcontrols":{
+               "1005":{
+                  "#name":"button \"LC\"",
+                  "custompropertysets":{
+                     "cGlassGeneral":{
+                        "id":1411682286561
+                     },
+                     "tRevGeneral":{
+                        "tRevUniqueID":1121892349049
+                     }
+                  },
+                  "properties":{
+                     "armBorder":false,
+                     "autoHilite":false,
+                     "backColor":"36,36,36",
+                     "foreColor":"0,255,0",
+                     "id":1005,
+                     "label":"LC",
+                     "layer":1,
+                     "menuMode":"pulldown",
+                     "name":"LC",
+                     "rect":"3,2,40,19",
+                     "showBorder":false,
+                     "style":"menu",
+                     "text":"Toggle hidePalettes\nClear MessageBox History\ntoUpper\n-\nEdit DEV TOOLS\nSave DEV TOOLS",
+                     "textFont":"Avenir Next Regular",
+                     "textSize":12,
+                     "textStyle":"bold",
+                     "threeD":false,
+                     "traversalOn":false
+                  }
+               },
+               "1036":{
+                  "#name":"image \"divider\"",
+                  "customproperties":{
+                     "ctRevID":1250890361
+                  },
+                  "properties":{
+                     "blendLevel":84,
+                     "borderWidth":1,
+                     "id":1036,
+                     "layer":2,
+                     "name":"divider",
+                     "opaque":false,
+                     "rect":"434,31,436,69",
+                     "repeatCount":-1,
+                     "showBorder":true,
+                     "text":"%file%: assets/DEV_TOOLS_1002_1036_text.png",
+                     "threeD":false,
+                     "visible":false
+                  }
+               },
+               "1042":{
+                  "#name":"image \"background\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1292431376130
+                     },
+                     "tmGradientData":{
+                        "conversionOffset":"0,0",
+                        "filloffsets":"0,0",
+                        "fillscale":150,
+                        "sourceAlpha":"%file%: assets/DEV_TOOLS_1002_1042_custompropertysets_tmGradientData_sourceAlpha.bin"
+                     },
+                     "tmSourceData":{
+                        "altId":0,
+                        "autoHilite":false,
+                        "autoTab":false,
+                        "behavior":"",
+                        "blendLevel":0,
+                        "borderWidth":2,
+                        "cantSelect":false,
+                        "colors":"255,255,255\n36,36,36\n102,102,102\nblack\n255,255,255\n172,172,172\ndarkgray\nblack",
+                        "disabled":false,
+                        "dontSearch":false,
+                        "dontWrap":false,
+                        "firstIndent":0,
+                        "fixedLineHeight":true,
+                        "hGrid":false,
+                        "hScroll":0,
+                        "hScrollbar":false,
+                        "height":40,
+                        "hilitedLines":"",
+                        "htmlText":"<p>graphic &quot;slot&quot; of group &quot;_grid&quot; of group &quot;_presets&quot; of card id 1002 of stack &quot;tmgradient&quot;</p>\n<p>ID: 1948    Width: 16    Height: 16    Left: 266    Top: 313    Right: 282    Bottom: 329</p>",
+                        "id":1035,
+                        "ink":"srcCopy",
+                        "kind":"field",
+                        "layer":11,
+                        "listBehavior":false,
+                        "lockLoc":false,
+                        "lockText":true,
+                        "margins":8,
+                        "multipleHilites":false,
+                        "name":"id output",
+                        "noncontiguousHilites":false,
+                        "opaque":true,
+                        "patterns":"\n\n\n\n\n\n\n",
+                        "rect":"0,18,855,58",
+                        "scroll":0,
+                        "scrollbarWidth":20,
+                        "shadow":false,
+                        "shadowOffset":4,
+                        "sharedText":false,
+                        "showBorder":true,
+                        "showFocusBorder":false,
+                        "showLines":false,
+                        "style":"rectangle",
+                        "tabStops":"",
+                        "textAlign":"left",
+                        "textFont":"Arial",
+                        "textHeight":14,
+                        "textSize":11,
+                        "textStyle":"bold",
+                        "threeD":true,
+                        "threeDHilite":false,
+                        "toggleHilites":false,
+                        "toolTip":"",
+                        "traversalOn":true,
+                        "vGrid":false,
+                        "vScroll":0,
+                        "vScrollbar":false,
+                        "visible":true,
+                        "width":855
+                     }
+                  },
+                  "properties":{
+                     "id":1042,
+                     "layer":3,
+                     "name":"background",
+                     "opaque":false,
+                     "rect":"-37,20,1856,60",
+                     "repeatCount":-1,
+                     "text":"%file%: assets/DEV_TOOLS_1002_1042_text.png"
+                  }
+               },
+               "1984":{
+                  "#name":"field \"id output\"",
+                  "customproperties":{
+                     "ctRevID":1249532659
+                  },
+                  "custompropertysets":{
+                     "cREVTable":{
+                        "currentview":"<p>card &quot;User Settings&quot; of stack &quot;prefs&quot;</p>"
+                     },
+                     "tRevGeneral":{
+                        "tRevUniqueID":1265332409234
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "backColor":"36,36,36",
+                     "borderColor":"black",
+                     "borderWidth":1,
+                     "bottomColor":"172,172,172",
+                     "focusColor":"black",
+                     "foreColor":"255,255,255",
+                     "hiliteColor":"102,102,102",
+                     "htmlText":"%file%: assets/DEV_TOOLS_1002_1984_htmlText.txt",
+                     "id":1984,
+                     "layer":18,
+                     "lockText":true,
+                     "margins":12,
+                     "name":"id output",
+                     "opaque":false,
+                     "rect":"-1,21,2086,61",
+                     "shadowColor":"darkgray",
+                     "showFocusBorder":false,
+                     "style":"transparent",
+                     "textFont":"Arial",
+                     "textHeight":13,
+                     "textSize":11,
+                     "textStyle":"bold",
+                     "topColor":"255,255,255"
+                  }
+               },
+               "1985":{
+                  "#name":"image \"GreyBubble.png\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1268780011646
+                     }
+                  },
+                  "properties":{
+                     "alwaysBuffer":true,
+                     "id":1985,
+                     "layer":4,
+                     "name":"GreyBubble.png",
+                     "opaque":false,
+                     "rect":"614,6,624,16",
+                     "repeatCount":-1,
+                     "text":"%file%: assets/DEV_TOOLS_1002_1985_text.png",
+                     "visible":false
+                  }
+               },
+               "1986":{
+                  "#name":"image \"GreenBubble.png\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1268780024331
+                     }
+                  },
+                  "properties":{
+                     "alwaysBuffer":true,
+                     "id":1986,
+                     "layer":5,
+                     "name":"GreenBubble.png",
+                     "opaque":false,
+                     "rect":"614,6,624,16",
+                     "repeatCount":-1,
+                     "text":"%file%: assets/DEV_TOOLS_1002_1986_text.png",
+                     "visible":false
+                  }
+               },
+               "1987":{
+                  "#name":"image \"success.png\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1268779996176
+                     }
+                  },
+                  "properties":{
+                     "alwaysBuffer":true,
+                     "id":1987,
+                     "layer":6,
+                     "lockLoc":true,
+                     "name":"success.png",
+                     "opaque":false,
+                     "rect":"782,24,802,44",
+                     "repeatCount":-1,
+                     "text":"%file%: assets/DEV_TOOLS_1002_1987_text.png",
+                     "visible":false
+                  }
+               },
+               "1988":{
+                  "#name":"image \"warning.png\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1268780001416
+                     }
+                  },
+                  "properties":{
+                     "alwaysBuffer":true,
+                     "id":1988,
+                     "layer":7,
+                     "lockLoc":true,
+                     "name":"warning.png",
+                     "opaque":false,
+                     "rect":"782,22,802,42",
+                     "repeatCount":-1,
+                     "text":"%file%: assets/DEV_TOOLS_1002_1988_text.png",
+                     "visible":false
+                  }
+               },
+               "1989":{
+                  "#name":"group \"blueScrollbar\"",
+                  "childcontrols":{
+                     "1990":{
+                        "#name":"image \"tmGaugeBase\"",
+                        "customproperties":{
+                           "tmGaugeTag":true
+                        },
+                        "properties":{
+                           "id":1990,
+                           "layer":9,
+                           "name":"tmGaugeBase",
+                           "rect":"704,38,804,46",
+                           "repeatCount":-1,
+                           "text":"%file%: assets/DEV_TOOLS_1002_1989_1990_text.png"
+                        }
+                     },
+                     "1991":{
+                        "#name":"image \"tmGaugeShadow\"",
+                        "customproperties":{
+                           "tmGaugeTag":true
+                        },
+                        "properties":{
+                           "id":1991,
+                           "layer":10,
+                           "name":"tmGaugeShadow",
+                           "opaque":false,
+                           "rect":"704,46,804,51",
+                           "repeatCount":-1,
+                           "text":"%file%: assets/DEV_TOOLS_1002_1989_1991_text.png"
+                        }
+                     },
+                     "1992":{
+                        "#name":"image \"tmGaugeBar\"",
+                        "customproperties":{
+                           "tmGaugeTag":true
+                        },
+                        "properties":{
+                           "id":1992,
+                           "layer":11,
+                           "lockLoc":true,
+                           "name":"tmGaugeBar",
+                           "opaque":false,
+                           "rect":"704,38,804,46",
+                           "repeatCount":-1,
+                           "text":"%file%: assets/DEV_TOOLS_1002_1989_1992_text.png"
+                        }
+                     },
+                     "1993":{
+                        "#name":"image \"tmGaugeHilite\"",
+                        "customproperties":{
+                           "tmGaugeTag":true
+                        },
+                        "properties":{
+                           "id":1993,
+                           "layer":12,
+                           "name":"tmGaugeHilite",
+                           "opaque":false,
+                           "rect":"704,40,804,44",
+                           "repeatCount":-1,
+                           "text":"%file%: assets/DEV_TOOLS_1002_1989_1993_text.png"
+                        }
+                     }
+                  },
+                  "customproperties":{
+                     "tmGaugeTag":true
+                  },
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1269989056718
+                     }
+                  },
+                  "properties":{
+                     "id":1989,
+                     "layer":8,
+                     "margins":0,
+                     "name":"blueScrollbar",
+                     "rect":"704,38,804,51",
+                     "visible":false
+                  }
+               },
+               "1995":{
+                  "#name":"image \"RedBubble.png\"",
+                  "properties":{
+                     "alwaysBuffer":true,
+                     "id":1995,
+                     "layer":13,
+                     "name":"RedBubble.png",
+                     "opaque":false,
+                     "rect":"614,6,624,16",
+                     "repeatCount":-1,
+                     "text":"%file%: assets/DEV_TOOLS_1002_1995_text.png",
+                     "visible":false
+                  }
+               },
+               "1996":{
+                  "#name":"button \"Sockets\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1280158685391
+                     }
+                  },
+                  "properties":{
+                     "foreColor":"255,230,0",
+                     "id":1996,
+                     "layer":14,
+                     "name":"Sockets",
+                     "opaque":false,
+                     "rect":"306,3,368,17",
+                     "style":"rectangle",
+                     "textFont":"Avenir Next Regular",
+                     "textSize":12,
+                     "traversalOn":false
+                  }
+               },
+               "1999":{
+                  "#name":"button \"Global Put\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1255386561784
+                     }
+                  },
+                  "properties":{
+                     "foreColor":"255,230,0",
+                     "id":1999,
+                     "layer":15,
+                     "name":"Global Put",
+                     "opaque":false,
+                     "rect":"182,3,244,17",
+                     "style":"rectangle",
+                     "textFont":"Avenir Next Regular",
+                     "textSize":12,
+                     "traversalOn":false
+                  }
+               },
+               "2000":{
+                  "#name":"field \"clean put\"",
+                  "customproperties":{
+                     "ctRevID":1249532659
+                  },
+                  "custompropertysets":{
+                     "cREVTable":{
+                        "bottomfieldloc":58,
+                        "cellxspacing":75,
+                        "cellyspacing":13,
+                        "currenthscroll":0,
+                        "currentview":"line 309 of stack \"CSI_cassiaGeneral\"\nline 1099 of stack \"CSI_API_internal\"\nline 831 of stack \"CDB_API\"\n",
+                        "currentvscroll":0,
+                        "currentxmouseloc":75,
+                        "currentymouseloc":32,
+                        "leftfieldloc":-5,
+                        "numbertabstops":1,
+                        "rightfieldloc":936,
+                        "scrollbarwidth":20,
+                        "topfieldloc":18,
+                        "viewablecolumns":13,
+                        "viewablerows":4
+                     },
+                     "tRevGeneral":{
+                        "tRevUniqueID":1265332409234
+                     }
+                  },
+                  "properties":{
+                     "backColor":"36,36,36",
+                     "borderColor":"black",
+                     "borderWidth":1,
+                     "bottomColor":"172,172,172",
+                     "dontWrap":true,
+                     "focusColor":"black",
+                     "foreColor":"255,255,255",
+                     "hScrollbar":true,
+                     "hiliteColor":"102,102,102",
+                     "id":2000,
+                     "layer":19,
+                     "listBehavior":true,
+                     "lockText":true,
+                     "margins":12,
+                     "name":"clean put",
+                     "rect":"0,55,1021,153",
+                     "scrollbarWidth":16,
+                     "shadowColor":"darkgray",
+                     "showFocusBorder":false,
+                     "style":"scrolling",
+                     "tabStops":75,
+                     "textFont":"Arial",
+                     "textHeight":13,
+                     "textSize":11,
+                     "textStyle":"bold",
+                     "topColor":"255,255,255",
+                     "vScrollbar":true,
+                     "visible":false
+                  }
+               },
+               "2001":{
+                  "#name":"button \"Clean\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1255386561784
+                     }
+                  },
+                  "properties":{
+                     "foreColor":"255,230,0",
+                     "id":2001,
+                     "layer":16,
+                     "name":"Clean",
+                     "opaque":false,
+                     "rect":"120,3,182,17",
+                     "style":"rectangle",
+                     "textFont":"Avenir Next Regular",
+                     "textSize":12,
+                     "traversalOn":false
+                  }
+               },
+               "2003":{
+                  "#name":"button \"Time\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1255386561784
+                     }
+                  },
+                  "properties":{
+                     "foreColor":"255,230,0",
+                     "id":2003,
+                     "layer":17,
+                     "name":"Time",
+                     "opaque":false,
+                     "rect":"58,3,120,17",
+                     "style":"rectangle",
+                     "textFont":"Avenir Next Regular",
+                     "textSize":12,
+                     "traversalOn":false
+                  }
+               },
+               "2021":{
+                  "#name":"button \"LC Legacy\"",
+                  "properties":{
+                     "foreColor":"255,255,255",
+                     "hiliteBorder":false,
+                     "id":2021,
+                     "layer":20,
+                     "name":"LC Legacy",
+                     "opaque":false,
+                     "rect":"482,-2,564,21",
+                     "showBorder":false,
+                     "style":"checkbox",
+                     "textAlign":"left",
+                     "textSize":12,
+                     "visible":false
+                  }
+               },
+               "2022":{
+                  "#name":"button \"Local Put\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1255386561784
+                     }
+                  },
+                  "properties":{
+                     "foreColor":"255,230,0",
+                     "id":2022,
+                     "layer":21,
+                     "name":"Local Put",
+                     "opaque":false,
+                     "rect":"244,3,306,17",
+                     "style":"rectangle",
+                     "textFont":"Avenir Next Regular",
+                     "textSize":12,
+                     "traversalOn":false
+                  }
+               }
+            },
+            "customproperties":{
+               "c2008Bailey":"%file%: assets/DEV_TOOLS_1002_customproperties_c2008Bailey.bin",
+               "c2008ETDRS":"%file%: assets/DEV_TOOLS_1002_customproperties_c2008ETDRS.bin",
+               "c2008Snellen":"%file%: assets/DEV_TOOLS_1002_customproperties_c2008Snellen.bin",
+               "c2009bBailey":"%file%: assets/DEV_TOOLS_1002_customproperties_c2009bBailey.bin",
+               "c2009bETDRS":"%file%: assets/DEV_TOOLS_1002_customproperties_c2009bETDRS.bin",
+               "c2009bSnellen":"%file%: assets/DEV_TOOLS_1002_customproperties_c2009bSnellen.bin",
+               "cKeyboardBailey":"%file%: assets/DEV_TOOLS_1002_customproperties_cKeyboardBailey.bin",
+               "cKeyboardETDRS":"%file%: assets/DEV_TOOLS_1002_customproperties_cKeyboardETDRS.bin",
+               "cKeyboardSnellen":"%file%: assets/DEV_TOOLS_1002_customproperties_cKeyboardSnellen.bin",
+               "cPV61Bailey":"%file%: assets/DEV_TOOLS_1002_customproperties_cPV61Bailey.bin",
+               "cPV61ETDRS":"%file%: assets/DEV_TOOLS_1002_customproperties_cPV61ETDRS.bin",
+               "cPV61Snellen":"%file%: assets/DEV_TOOLS_1002_customproperties_cPV61Snellen.bin"
+            },
+            "custompropertysets":{
+               "cGlassGeneral":{
+                  "id":1411682811979
+               },
+               "tRevGeneral":{
+                  "tRevUniqueID":1265331150710
+               }
+            },
+            "properties":{
+               "backColor":"36,36,36",
+               "borderWidth":3,
+               "id":1002,
+               "name":"development tools",
+               "threeD":false
+            }
+         }
+      },
+      "customproperties":{
+         "CSdevtools":false,
+         "CSmenubar":true,
+         "cDefaultStack":"DEV TOOLS",
+         "passwword":""
+      },
+      "custompropertysets":{
+         "cREVLoadInfo":{
+            "inMenu":true,
+            "load":"startup",
+            "mode":"Palette"
+         },
+         "navSoStackSettings":""
+      },
+      "longID":"stack \"DEV TOOLS\"",
+      "properties":{
+         "backColor":"0,0,0",
+         "bottomColor":"172,172,172",
+         "decorations":"",
+         "destroyStack":true,
+         "destroyWindow":true,
+         "fileName":"DEV TOOLS.rev",
+         "foreColor":"Black",
+         "hiliteColor":"102,102,102",
+         "id":2024,
+         "liveResizing":false,
+         "name":"DEV TOOLS",
+         "rect":"0,77,919,132",
+         "shadowColor":"darkgray",
+         "style":"palette",
+         "title":"Tool Box",
+         "topColor":"white"
+      },
+      "sharedGroupIDs":""
+   }
+}

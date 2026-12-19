@@ -1,0 +1,13 @@
+Script "stack_DEV_TOOLS_button_id_2021"
+
+/*
+# Name: button "LC Legacy" of card "development tools" of stack "DEV TOOLS"
+# ID:   button id 2021 of card id 1002 of stack "DEV TOOLS"
+# Hash: veZYd1tbv8D9y1By0i4XSg==
+*/
+
+
+//DOCUMENTATION
+//BUTTON SERVES AS A FLAG FOR 'saveStackRequest' CODE IN FIELD 'ID OUTPUT'
+//I HAVE NOT BEEN USING THIS CODE LATELY AND HAVE COMMENTED IT
+//IF YOU REGULARLY SWITCH BETWEEN OLDER VERSIONS OF LIVECODE THEN THIS MAY BE USEFUL TO YOU
