@@ -1,6 +1,14 @@
+# Specific files #
+##################
 */*_Scripts/diff/*
 */*_Scripts/extra/*
 */*_vers/*
+
+# Logs and databases #
+######################
+*.log
+*.sql
+*.sqlite
 
 # OS generated files #
 ######################
@@ -10,4 +18,3 @@
 .Spotlight-V100
 .Trashes
 Icon?
-
