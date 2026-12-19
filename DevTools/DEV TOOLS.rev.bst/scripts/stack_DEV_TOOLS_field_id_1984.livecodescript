@@ -3,7 +3,7 @@ Script "stack_DEV_TOOLS_field_id_1984"
 /*
 # Name: field "id output" of card "development tools" of stack "DEV TOOLS"
 # ID:   field id 1984 of card id 1002 of stack "DEV TOOLS"
-# Hash: 4IqhR31eFK0RYhL3iY5KGQ==
+# Hash: +44wuRp45e3ceatr+25Z7w==
 */
 
 
@@ -415,7 +415,8 @@ on rawKeyDown pKey
     pass rawKeyDown
 end rawKeyDown
 
-
+-- commenting out as it does not work well with OXT-Beyond
+/*
 command seColorizationLoadScheme pScheme, @rPreferencesArray
     if not the hilite of button "Dark Theme" of card "development tools" of stack "DEV TOOLS" then
          put "group commands none 73,116,200" & return & \
@@ -557,3 +558,4 @@ command seColorizationLoadScheme pScheme, @rPreferencesArray
               break
     end switch
 end seColorizationLoadScheme
+*/

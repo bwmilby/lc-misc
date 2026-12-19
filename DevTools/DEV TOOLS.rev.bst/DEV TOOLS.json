@@ -26,7 +26,7 @@
                      "behavior":"stack \"menus behavior\"",
                      "foreColor":"0,255,0",
                      "id":1005,
-                     "label":"LC",
+                     "label":"OXT",
                      "layer":1,
                      "menuHistory":6,
                      "menuMode":"pulldown",
@@ -382,7 +382,8 @@
                      "showBorder":false,
                      "style":"checkbox",
                      "textAlign":"left",
-                     "textSize":12
+                     "textSize":12,
+                     "visible":false
                   }
                },
                "2022":{
@@ -415,7 +416,6 @@
                   "properties":{
                      "foreColor":"255,255,255",
                      "hiliteBorder":false,
-                     "hilited":true,
                      "id":2025,
                      "layer":13,
                      "name":"Dark Theme",
@@ -424,7 +424,8 @@
                      "showBorder":false,
                      "style":"checkbox",
                      "textAlign":"left",
-                     "textSize":12
+                     "textSize":12,
+                     "visible":false
                   }
                }
             },
@@ -476,7 +477,6 @@
       "longID":"stack \"DEV TOOLS\"",
       "properties":{
          "backColor":"0,0,0",
-         "behavior":"stack \"devToolsSupport\"",
          "bottomColor":"172,172,172",
          "decorations":"",
          "destroyStack":true,
