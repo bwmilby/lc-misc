@@ -28,6 +28,7 @@
                      "id":1005,
                      "label":"LC",
                      "layer":1,
+                     "menuHistory":6,
                      "menuMode":"pulldown",
                      "name":"LC",
                      "rect":"3,2,40,19",

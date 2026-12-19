@@ -3,7 +3,7 @@ Script "stack_DEV_TOOLS"
 /*
 # Name: stack "DEV TOOLS"
 # ID:   stack "DEV TOOLS"
-# Hash: 9tcr77bc08RLQ3SMPr5Wdw==
+# Hash: gU/14egCUGC0gDcQZ9lRTA==
 */
 
 
@@ -1071,7 +1071,7 @@ end _buildDeclarationBlocks
 
 
 private command _reassembleCode @rMachineCodeA, @rHumanCodeA, @rCommentsA, pHandlerList
-   local tCurrentOrder, tLastHandler, tNewHumanCode, tSpacer, tLineAfterDefinition
+   local tCurrentOrder, tLastHandler, tNewHumanCode, tSpacer, tLineAfterDefinition, tLine, tComment
    
    repeat kCC_HandlerSpacing
       put lf after tSpacer //BUILD THE SPACER ONLY ONCE
@@ -1083,6 +1083,7 @@ private command _reassembleCode @rMachineCodeA, @rHumanCodeA, @rCommentsA, pHand
    put rMachineCodeA["empty"]["declared"] after tNewHumanCode
    delete line 1 of pHandlerList //GET RID OF 'EMPTY' HANDLER
    put empty into tLastHandler
+   put false into tComment
    
    put 1 into tCurrentOrder
    repeat for each line tHandler in pHandlerList
@@ -1100,14 +1101,34 @@ private command _reassembleCode @rMachineCodeA, @rHumanCodeA, @rCommentsA, pHand
       end repeat
       
       //INJECT DECLARATIONS INTO HANDLER
-      if rMachineCodeA[tHandler]["declared"] is not empty then \
-            put lf & rMachineCodeA[tHandler]["declared"] & lf after \
-            line (rMachineCodeA[tHandler]["lineStartAlt"] - rMachineCodeA[tHandler]["lineStart"])+1 of rHumanCodeA[tHandler]
+      if rMachineCodeA[tHandler]["declared"] is not empty then
+         put (rMachineCodeA[tHandler]["lineStartAlt"] - rMachineCodeA[tHandler]["lineStart"])+1 \
+               into tLine
+         put lf & rMachineCodeA[tHandler]["declared"] after \
+               line tLine of rHumanCodeA[tHandler]
+         //ENSURE LINE FOLLOWING DECLARATIONS IS THE "--" COMMENT
+         add the number of lines of rMachineCodeA[tHandler]["declared"] to tLine
+         if the num of words of line tLine+1 of rHumanCodeA[tHandler] = 0 then
+            put "--" into line tLine+1 of rHumanCodeA[tHandler]
+         end if
+         if word 1 of line tLine+1 of rHumanCodeA[tHandler] is not "--" then
+            put "--" & lf before line tLine+1 of rHumanCodeA[tHandler]
+         end if
+      end if
       
-      if tNewHumanCode is not empty and "____" is not in tLastHandler then put tSpacer after tNewHumanCode
+      //ADDED tComment TO REMOVE SPACE BETWEEN COMMENT AND HANDLER
+      if tNewHumanCode is not empty and "____" is not in tLastHandler and not tComment then put tSpacer after tNewHumanCode
       if "____" is in tHandler then put lf after tNewHumanCode //EXTRA SPACE BEFORE FOLDERS
       put rHumanCodeA[tHandler] after tNewHumanCode
-      if rCommentsA[tCurrentOrder] is not empty then put lf & tSpacer & rCommentsA[tCurrentOrder] after tNewHumanCode
+      put rCommentsA[tCurrentOrder] is not empty into tComment
+      if tComment then //ONLY ONE LINE BETWEEN FOLDER AND COMMENT
+         if "____" is not in tHandler then
+            put tSpacer after tNewHumanCode
+         else
+            put lf after tNewHumanCode
+         end if
+         put lf & rCommentsA[tCurrentOrder] after tNewHumanCode
+      end if
       put tHandler into tLastHandler
    end repeat
    put lf after tNewHumanCode
