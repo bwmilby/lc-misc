@@ -1,2 +1,0 @@
-<p><font color="#FFFF00">field "id output" of card "development tools" of stack "DEV TOOLS"</font></p>
-<p>ID: 1984   Layer: 18   Lock: true   autoHilite: false    Width: 2087    Height: 40    Left: -1    Top: 21    Right: 2086    Bottom: 61    TabStops: </p>

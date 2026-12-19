@@ -3,13 +3,13 @@ Script "stack_DEV_TOOLS_field_id_2000"
 /*
 # Name: field "clean put" of card "development tools" of stack "DEV TOOLS"
 # ID:   field id 2000 of card id 1002 of stack "DEV TOOLS"
-# Hash: s2YruxwwWxxkHGnSjIB0Eg==
+# Hash: 5SRAvQXGrSYCFQhfslocbg==
 */
 
 
 on mouseUp
-     local tChar1, tChar2, tID, tCurrentLine, tStatement, tFoundWord, tNumOfWordsTotal
-     local tEndWord, tTotalWordCount, tScriptEditor, tControlID, tStackName, tControlName, tControlType, tCardName
+     local tCardName, tControlID, tControlName, tControlType, tCurrentLine
+     local tEndWord, tFoundWord, tStackName, tStatement, tTotalWordCount
      
      set the caseSensitive to true
      

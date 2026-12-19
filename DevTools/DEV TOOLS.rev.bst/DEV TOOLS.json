@@ -2,7 +2,7 @@
    "#mainstack":"DEV TOOLS",
    "DEV TOOLS":{
       "#name":"stack \"DEV TOOLS\"",
-      "#substacks":"",
+      "#substacks":"menus behavior",
       "backgroundIDs":"",
       "cardIDs":1002,
       "childcontrols":{
@@ -23,6 +23,7 @@
                      "armBorder":false,
                      "autoHilite":false,
                      "backColor":"36,36,36",
+                     "behavior":"stack \"menus behavior\"",
                      "foreColor":"0,255,0",
                      "id":1005,
                      "label":"LC",
@@ -35,7 +36,6 @@
                      "text":"Toggle hidePalettes\nClear MessageBox History\ntoUpper\n-\nEdit DEV TOOLS\nSave DEV TOOLS",
                      "textFont":"Avenir Next Regular",
                      "textSize":12,
-                     "textStyle":"bold",
                      "threeD":false,
                      "traversalOn":false
                   }
@@ -165,195 +165,23 @@
                      "focusColor":"black",
                      "foreColor":"255,255,255",
                      "hiliteColor":"102,102,102",
-                     "htmlText":"%file%: assets/DEV_TOOLS_1002_1984_htmlText.txt",
+                     "htmlText":"<p><font color=\"#FFFF00\">image \"background\" of card \"development tools\" of stack \"DEV TOOLS\"</font></p>\n<p>ID: 1042   Layer: 3    Width: 1893    Height: 40    Left: -37    Top: 20    Right: 1856    Bottom: 60</p>",
                      "id":1984,
-                     "layer":18,
+                     "layer":8,
                      "lockText":true,
                      "margins":12,
                      "name":"id output",
                      "opaque":false,
-                     "rect":"-1,21,2086,61",
+                     "rect":"2,22,777,54",
                      "shadowColor":"darkgray",
+                     "showBorder":false,
                      "showFocusBorder":false,
                      "style":"transparent",
                      "textFont":"Arial",
                      "textHeight":13,
                      "textSize":11,
-                     "textStyle":"bold",
+                     "threeD":false,
                      "topColor":"255,255,255"
-                  }
-               },
-               "1985":{
-                  "#name":"image \"GreyBubble.png\"",
-                  "custompropertysets":{
-                     "tRevGeneral":{
-                        "tRevUniqueID":1268780011646
-                     }
-                  },
-                  "properties":{
-                     "alwaysBuffer":true,
-                     "id":1985,
-                     "layer":4,
-                     "name":"GreyBubble.png",
-                     "opaque":false,
-                     "rect":"614,6,624,16",
-                     "repeatCount":-1,
-                     "text":"%file%: assets/DEV_TOOLS_1002_1985_text.png",
-                     "visible":false
-                  }
-               },
-               "1986":{
-                  "#name":"image \"GreenBubble.png\"",
-                  "custompropertysets":{
-                     "tRevGeneral":{
-                        "tRevUniqueID":1268780024331
-                     }
-                  },
-                  "properties":{
-                     "alwaysBuffer":true,
-                     "id":1986,
-                     "layer":5,
-                     "name":"GreenBubble.png",
-                     "opaque":false,
-                     "rect":"614,6,624,16",
-                     "repeatCount":-1,
-                     "text":"%file%: assets/DEV_TOOLS_1002_1986_text.png",
-                     "visible":false
-                  }
-               },
-               "1987":{
-                  "#name":"image \"success.png\"",
-                  "custompropertysets":{
-                     "tRevGeneral":{
-                        "tRevUniqueID":1268779996176
-                     }
-                  },
-                  "properties":{
-                     "alwaysBuffer":true,
-                     "id":1987,
-                     "layer":6,
-                     "lockLoc":true,
-                     "name":"success.png",
-                     "opaque":false,
-                     "rect":"782,24,802,44",
-                     "repeatCount":-1,
-                     "text":"%file%: assets/DEV_TOOLS_1002_1987_text.png",
-                     "visible":false
-                  }
-               },
-               "1988":{
-                  "#name":"image \"warning.png\"",
-                  "custompropertysets":{
-                     "tRevGeneral":{
-                        "tRevUniqueID":1268780001416
-                     }
-                  },
-                  "properties":{
-                     "alwaysBuffer":true,
-                     "id":1988,
-                     "layer":7,
-                     "lockLoc":true,
-                     "name":"warning.png",
-                     "opaque":false,
-                     "rect":"782,22,802,42",
-                     "repeatCount":-1,
-                     "text":"%file%: assets/DEV_TOOLS_1002_1988_text.png",
-                     "visible":false
-                  }
-               },
-               "1989":{
-                  "#name":"group \"blueScrollbar\"",
-                  "childcontrols":{
-                     "1990":{
-                        "#name":"image \"tmGaugeBase\"",
-                        "customproperties":{
-                           "tmGaugeTag":true
-                        },
-                        "properties":{
-                           "id":1990,
-                           "layer":9,
-                           "name":"tmGaugeBase",
-                           "rect":"704,38,804,46",
-                           "repeatCount":-1,
-                           "text":"%file%: assets/DEV_TOOLS_1002_1989_1990_text.png"
-                        }
-                     },
-                     "1991":{
-                        "#name":"image \"tmGaugeShadow\"",
-                        "customproperties":{
-                           "tmGaugeTag":true
-                        },
-                        "properties":{
-                           "id":1991,
-                           "layer":10,
-                           "name":"tmGaugeShadow",
-                           "opaque":false,
-                           "rect":"704,46,804,51",
-                           "repeatCount":-1,
-                           "text":"%file%: assets/DEV_TOOLS_1002_1989_1991_text.png"
-                        }
-                     },
-                     "1992":{
-                        "#name":"image \"tmGaugeBar\"",
-                        "customproperties":{
-                           "tmGaugeTag":true
-                        },
-                        "properties":{
-                           "id":1992,
-                           "layer":11,
-                           "lockLoc":true,
-                           "name":"tmGaugeBar",
-                           "opaque":false,
-                           "rect":"704,38,804,46",
-                           "repeatCount":-1,
-                           "text":"%file%: assets/DEV_TOOLS_1002_1989_1992_text.png"
-                        }
-                     },
-                     "1993":{
-                        "#name":"image \"tmGaugeHilite\"",
-                        "customproperties":{
-                           "tmGaugeTag":true
-                        },
-                        "properties":{
-                           "id":1993,
-                           "layer":12,
-                           "name":"tmGaugeHilite",
-                           "opaque":false,
-                           "rect":"704,40,804,44",
-                           "repeatCount":-1,
-                           "text":"%file%: assets/DEV_TOOLS_1002_1989_1993_text.png"
-                        }
-                     }
-                  },
-                  "customproperties":{
-                     "tmGaugeTag":true
-                  },
-                  "custompropertysets":{
-                     "tRevGeneral":{
-                        "tRevUniqueID":1269989056718
-                     }
-                  },
-                  "properties":{
-                     "id":1989,
-                     "layer":8,
-                     "margins":0,
-                     "name":"blueScrollbar",
-                     "rect":"704,38,804,51",
-                     "visible":false
-                  }
-               },
-               "1995":{
-                  "#name":"image \"RedBubble.png\"",
-                  "properties":{
-                     "alwaysBuffer":true,
-                     "id":1995,
-                     "layer":13,
-                     "name":"RedBubble.png",
-                     "opaque":false,
-                     "rect":"614,6,624,16",
-                     "repeatCount":-1,
-                     "text":"%file%: assets/DEV_TOOLS_1002_1995_text.png",
-                     "visible":false
                   }
                },
                "1996":{
@@ -364,15 +192,20 @@
                      }
                   },
                   "properties":{
+                     "autoHilite":false,
                      "foreColor":"255,230,0",
                      "id":1996,
-                     "layer":14,
+                     "layer":4,
                      "name":"Sockets",
                      "opaque":false,
-                     "rect":"306,3,368,17",
+                     "rect":"302,2,367,19",
+                     "sharedHilite":false,
+                     "showBorder":false,
+                     "showFocusBorder":false,
                      "style":"rectangle",
                      "textFont":"Avenir Next Regular",
                      "textSize":12,
+                     "threeD":false,
                      "traversalOn":false
                   }
                },
@@ -384,15 +217,20 @@
                      }
                   },
                   "properties":{
+                     "autoHilite":false,
                      "foreColor":"255,230,0",
                      "id":1999,
-                     "layer":15,
+                     "layer":5,
                      "name":"Global Put",
                      "opaque":false,
-                     "rect":"182,3,244,17",
+                     "rect":"172,3,237,20",
+                     "sharedHilite":false,
+                     "showBorder":false,
+                     "showFocusBorder":false,
                      "style":"rectangle",
                      "textFont":"Avenir Next Regular",
                      "textSize":12,
+                     "threeD":false,
                      "traversalOn":false
                   }
                },
@@ -434,7 +272,7 @@
                      "hScrollbar":true,
                      "hiliteColor":"102,102,102",
                      "id":2000,
-                     "layer":19,
+                     "layer":9,
                      "listBehavior":true,
                      "lockText":true,
                      "margins":12,
@@ -462,15 +300,20 @@
                      }
                   },
                   "properties":{
+                     "autoHilite":false,
                      "foreColor":"255,230,0",
                      "id":2001,
-                     "layer":16,
+                     "layer":6,
                      "name":"Clean",
                      "opaque":false,
-                     "rect":"120,3,182,17",
+                     "rect":"107,2,172,19",
+                     "sharedHilite":false,
+                     "showBorder":false,
+                     "showFocusBorder":false,
                      "style":"rectangle",
                      "textFont":"Avenir Next Regular",
                      "textSize":12,
+                     "threeD":false,
                      "traversalOn":false
                   }
                },
@@ -482,15 +325,45 @@
                      }
                   },
                   "properties":{
+                     "autoHilite":false,
                      "foreColor":"255,230,0",
                      "id":2003,
-                     "layer":17,
+                     "layer":7,
                      "name":"Time",
                      "opaque":false,
-                     "rect":"58,3,120,17",
+                     "rect":"42,2,107,19",
+                     "sharedHilite":false,
+                     "showBorder":false,
+                     "showFocusBorder":false,
                      "style":"rectangle",
                      "textFont":"Avenir Next Regular",
                      "textSize":12,
+                     "threeD":false,
+                     "traversalOn":false
+                  }
+               },
+               "2015":{
+                  "#name":"button \"Organize\"",
+                  "custompropertysets":{
+                     "tRevGeneral":{
+                        "tRevUniqueID":1255386561784
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "foreColor":"255,230,0",
+                     "id":2015,
+                     "layer":10,
+                     "name":"Organize",
+                     "opaque":false,
+                     "rect":"367,2,432,19",
+                     "sharedHilite":false,
+                     "showBorder":false,
+                     "showFocusBorder":false,
+                     "style":"rectangle",
+                     "textFont":"Avenir Next Regular",
+                     "textSize":12,
+                     "threeD":false,
                      "traversalOn":false
                   }
                },
@@ -499,16 +372,16 @@
                   "properties":{
                      "foreColor":"255,255,255",
                      "hiliteBorder":false,
+                     "hilited":true,
                      "id":2021,
-                     "layer":20,
+                     "layer":11,
                      "name":"LC Legacy",
                      "opaque":false,
-                     "rect":"482,-2,564,21",
+                     "rect":"876,28,958,51",
                      "showBorder":false,
                      "style":"checkbox",
                      "textAlign":"left",
-                     "textSize":12,
-                     "visible":false
+                     "textSize":12
                   }
                },
                "2022":{
@@ -519,16 +392,38 @@
                      }
                   },
                   "properties":{
+                     "autoHilite":false,
                      "foreColor":"255,230,0",
                      "id":2022,
-                     "layer":21,
+                     "layer":12,
                      "name":"Local Put",
                      "opaque":false,
-                     "rect":"244,3,306,17",
+                     "rect":"237,2,302,19",
+                     "sharedHilite":false,
+                     "showBorder":false,
+                     "showFocusBorder":false,
                      "style":"rectangle",
                      "textFont":"Avenir Next Regular",
                      "textSize":12,
+                     "threeD":false,
                      "traversalOn":false
+                  }
+               },
+               "2025":{
+                  "#name":"button \"Dark Theme\"",
+                  "properties":{
+                     "foreColor":"255,255,255",
+                     "hiliteBorder":false,
+                     "hilited":true,
+                     "id":2025,
+                     "layer":13,
+                     "name":"Dark Theme",
+                     "opaque":false,
+                     "rect":"780,28,876,51",
+                     "showBorder":false,
+                     "style":"checkbox",
+                     "textAlign":"left",
+                     "textSize":12
                   }
                }
             },
@@ -580,6 +475,7 @@
       "longID":"stack \"DEV TOOLS\"",
       "properties":{
          "backColor":"0,0,0",
+         "behavior":"stack \"devToolsSupport\"",
          "bottomColor":"172,172,172",
          "decorations":"",
          "destroyStack":true,
@@ -587,7 +483,7 @@
          "fileName":"DEV TOOLS.rev",
          "foreColor":"Black",
          "hiliteColor":"102,102,102",
-         "id":2024,
+         "id":2030,
          "liveResizing":false,
          "name":"DEV TOOLS",
          "rect":"0,77,919,132",
@@ -595,6 +491,26 @@
          "style":"palette",
          "title":"Tool Box",
          "topColor":"white"
+      },
+      "sharedGroupIDs":""
+   },
+   "menus behavior":{
+      "#name":"stack \"menus behavior\"",
+      "backgroundIDs":"",
+      "cardIDs":1002,
+      "childcontrols":{
+         "1002":{
+            "#name":"card id 1002",
+            "properties":{
+               "id":1002
+            }
+         }
+      },
+      "longID":"stack \"menus behavior\" of stack \"DEV TOOLS\"",
+      "properties":{
+         "id":1002,
+         "name":"menus behavior",
+         "rect":"386,512,786,912"
       },
       "sharedGroupIDs":""
    }
