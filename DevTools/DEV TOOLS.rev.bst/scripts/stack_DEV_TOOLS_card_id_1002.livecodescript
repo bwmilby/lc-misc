@@ -3,7 +3,7 @@ Script "stack_DEV_TOOLS_card_id_1002"
 /*
 # Name: card "development tools" of stack "DEV TOOLS"
 # ID:   card id 1002 of stack "DEV TOOLS"
-# Hash: u3ijQ57EvwPbw2FRFdnf0g==
+# Hash: Y4l+9mRUX572Y5r4PQQT9Q==
 */
 
 
@@ -55,7 +55,10 @@ end preOpenCard
 
 
 on updateStackLocation
-   set the topLeft of this stack to (the right of stack "revMenubar"),(the top of stack "revMenubar")
+   -- Use this line to put beside menu bar
+   --set the topLeft of this stack to (the right of stack "revMenubar"),(the top of stack "revMenubar")
+   -- Use this line to put under menu bar
+   set the topLeft of this stack to 0,(the bottom of stack "revMenubar") - sTopOffset
 end updateStackLocation
 
 
