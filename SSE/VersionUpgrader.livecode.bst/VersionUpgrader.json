@@ -1,0 +1,100 @@
+{
+   "#mainstack":"VersionUpgrader",
+   "VersionUpgrader":{
+      "#name":"stack \"VersionUpgrader\"",
+      "#substacks":"",
+      "backgroundIDs":"",
+      "cardIDs":1002,
+      "childcontrols":{
+         "1002":{
+            "#name":"card id 1002",
+            "childcontrols":{
+               "1003":{
+                  "#name":"button \"Update Versions\"",
+                  "properties":{
+                     "id":1003,
+                     "layer":1,
+                     "name":"Update Versions",
+                     "rect":"25,17,147,40",
+                     "traversalOn":false
+                  }
+               },
+               "1004":{
+                  "#name":"field \"Field\"",
+                  "customproperties":{
+                     "cellFormatting":false
+                  },
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "id":1004,
+                     "layer":2,
+                     "name":"Field",
+                     "rect":"22,59,577,601",
+                     "scrollbarWidth":16,
+                     "style":"scrolling",
+                     "vScrollbar":true
+                  }
+               }
+            },
+            "properties":{
+               "id":1002
+            }
+         }
+      },
+      "custompropertysets":{
+         "cRevStandaloneSettings":{
+            "MacOSX arm64":true,
+            "MacOSX x86-64":false,
+            "OSX,copyright":"2026  All rights reserved worldwide",
+            "OSX,documentExtension":"",
+            "OSX,documentType":"",
+            "OSX,identifier":"com..versionupgrader",
+            "OSX,info":"VersionUpgrader Version 1.0.0.0",
+            "OSX,longVersion":"VersionUpgrader 1.0.0.0",
+            "OSX,name":"VersionUpgrader",
+            "OSX,shortVersion":"1.0.0.0",
+            "OSX,signature":"????",
+            "UNIX,colorChooser":true,
+            "UNIX,fileSelector":true,
+            "UNIX,pageSetup":true,
+            "UNIX,printerChooser":true,
+            "Windows,FileDescription":"VersionUpgrader 1.0.0.0 for Windows",
+            "Windows,LegalCopyright":"2026  All rights reserved worldwide",
+            "Windows,ProductName":"VersionUpgrader",
+            "Windows,companyname":"",
+            "Windows,documenticonFile":"/Applications/LiveCode 11.0.0.app/Contents/Tools/Runtime/Windows/x86-32/Support/Sample Icons/genericdoc.ico",
+            "Windows,fileversion1":1,
+            "Windows,fileversion2":0,
+            "Windows,fileversion3":0,
+            "Windows,fileversion4":0,
+            "Windows,iconFile":"/Applications/LiveCode 11.0.0.app/Contents/Tools/Runtime/Windows/x86-32/Support/Sample Icons/genericapp.ico",
+            "Windows,productversion1":1,
+            "Windows,productversion2":0,
+            "Windows,productversion3":0,
+            "Windows,productversion4":0,
+            "answerDialog":true,
+            "askDialog":true,
+            "cursors":false,
+            "defaultBuildFolder":"/Users/milby/Desktop",
+            "inclusions":"search",
+            "name":"VersionUpgrader",
+            "scriptLibraries":""
+         }
+      },
+      "longID":"stack \"VersionUpgrader\"",
+      "properties":{
+         "fileName":"VersionUpgrader.livecode",
+         "id":1005,
+         "name":"VersionUpgrader",
+         "rect":"199,120,810,752"
+      },
+      "sharedGroupIDs":""
+   }
+}

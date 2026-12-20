@@ -1,0 +1,321 @@
+{
+   "#mainstack":"massEdit",
+   "massEdit":{
+      "#name":"stack \"massEdit\"",
+      "#substacks":"",
+      "backgroundIDs":"",
+      "cardIDs":1002,
+      "childcontrols":{
+         "1002":{
+            "#name":"card id 1002",
+            "childcontrols":{
+               "1003":{
+                  "#name":"field \"Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Custom Property Sets to Skip</p>",
+                     "id":1003,
+                     "layer":1,
+                     "lockText":true,
+                     "name":"Label Field",
+                     "opaque":false,
+                     "rect":"17,6,230,35",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"center",
+                     "traversalOn":false
+                  }
+               },
+               "1004":{
+                  "#name":"field \"propertySets\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>bwmScriptTracker</p>\n<p>SmartCrumbsVCW</p>",
+                     "id":1004,
+                     "layer":2,
+                     "name":"propertySets",
+                     "rect":"17,36,231,139",
+                     "scrollbarWidth":16,
+                     "style":"scrolling",
+                     "vScrollbar":true
+                  }
+               },
+               "1006":{
+                  "#name":"field \"Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Folders to Export</p>",
+                     "id":1006,
+                     "layer":3,
+                     "lockText":true,
+                     "name":"Label Field",
+                     "opaque":false,
+                     "rect":"17,209,226,230",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"center",
+                     "traversalOn":false
+                  }
+               },
+               "1007":{
+                  "#name":"field \"folders\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>builder</p>\n<p>engine</p>\n<p>ide</p>\n<p>Installer</p>\n<p>lcidlc</p>\n<p>revdb</p>\n<p>revfont</p>\n<p>revspeech</p>\n<p>revtestexternal</p>\n<p>revvideograbber</p>\n<p>revxml</p>\n<p>revzip</p>\n<p>tools</p>",
+                     "id":1007,
+                     "layer":4,
+                     "name":"folders",
+                     "rect":"18,233,229,330",
+                     "scrollbarWidth":16,
+                     "style":"scrolling",
+                     "vScrollbar":true
+                  }
+               },
+               "1008":{
+                  "#name":"field \"Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Stack Source Location</p>",
+                     "id":1008,
+                     "layer":5,
+                     "lockText":true,
+                     "name":"Label Field",
+                     "opaque":false,
+                     "rect":"20,149,229,170",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"center",
+                     "traversalOn":false
+                  }
+               },
+               "1009":{
+                  "#name":"field \"sourceFolder\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>../</p>",
+                     "id":1009,
+                     "layer":6,
+                     "name":"sourceFolder",
+                     "rect":"17,178,230,199"
+                  }
+               },
+               "1013":{
+                  "#name":"field \"currentPath\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "id":1013,
+                     "layer":7,
+                     "name":"currentPath",
+                     "rect":"124,359,481,380"
+                  }
+               },
+               "1014":{
+                  "#name":"field \"Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Current path:</p>",
+                     "id":1014,
+                     "layer":8,
+                     "lockText":true,
+                     "name":"Label Field",
+                     "opaque":false,
+                     "rect":"19,357,119,378",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"right",
+                     "traversalOn":false
+                  }
+               },
+               "1015":{
+                  "#name":"field \"Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Custom Property Keys to Skip</p>",
+                     "id":1015,
+                     "layer":9,
+                     "lockText":true,
+                     "name":"Label Field",
+                     "opaque":false,
+                     "rect":"247,6,460,35",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"center",
+                     "traversalOn":false
+                  }
+               },
+               "1016":{
+                  "#name":"field \"propertyKeys\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "id":1016,
+                     "layer":10,
+                     "name":"propertyKeys",
+                     "rect":"260,34,474,137",
+                     "scrollbarWidth":16,
+                     "style":"scrolling",
+                     "vScrollbar":true
+                  }
+               },
+               "1018":{
+                  "#name":"field \"Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Stack Export Location</p>",
+                     "id":1018,
+                     "layer":11,
+                     "lockText":true,
+                     "name":"Label Field",
+                     "opaque":false,
+                     "rect":"264,151,473,172",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"center",
+                     "traversalOn":false
+                  }
+               },
+               "1019":{
+                  "#name":"field \"exportFolder\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>./</p>",
+                     "id":1019,
+                     "layer":12,
+                     "name":"exportFolder",
+                     "rect":"261,175,474,196"
+                  }
+               },
+               "1020":{
+                  "#name":"button \"autoClose\"",
+                  "properties":{
+                     "hiliteBorder":false,
+                     "hilited":true,
+                     "id":1020,
+                     "label":"Close when export finishes",
+                     "layer":13,
+                     "name":"autoClose",
+                     "opaque":false,
+                     "rect":"263,233,468,256",
+                     "showBorder":false,
+                     "style":"checkbox",
+                     "textAlign":"left"
+                  }
+               }
+            },
+            "properties":{
+               "id":1002
+            }
+         }
+      },
+      "longID":"stack \"massEdit\"",
+      "properties":{
+         "fileName":"massEdit.livecode",
+         "id":1020,
+         "name":"massEdit",
+         "rect":"185,208,696,620",
+         "title":"Stack Mass Edit"
+      },
+      "sharedGroupIDs":""
+   }
+}

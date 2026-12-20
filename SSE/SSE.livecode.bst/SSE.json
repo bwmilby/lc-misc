@@ -1,0 +1,355 @@
+{
+   "#mainstack":"SSE",
+   "SSE":{
+      "#name":"stack \"SSE\"",
+      "#substacks":"",
+      "backgroundIDs":"",
+      "cardIDs":1002,
+      "childcontrols":{
+         "1002":{
+            "#name":"card id 1002",
+            "childcontrols":{
+               "1003":{
+                  "#name":"widget \"StackTree\"",
+                  "$kind":"com.livecode.widget.treeview",
+                  "$state":{
+                     "alternate row backgrounds":true,
+                     "array":"",
+                     "array style":true,
+                     "auto fold state reset":false,
+                     "chars to trim from key":0,
+                     "hilite new element":false,
+                     "icon height":10,
+                     "read only":true,
+                     "scroll hilited element into view":false,
+                     "separator ratio":0.5,
+                     "show border":true,
+                     "show hover row":true,
+                     "show separator":false,
+                     "show values":true,
+                     "sort ascending":true,
+                     "sort numeric":true,
+                     "text height":0,
+                     "vertical scrollbar":true
+                  },
+                  "properties":{
+                     "id":1003,
+                     "layer":1,
+                     "name":"StackTree",
+                     "rect":"18,82,391,585"
+                  }
+               },
+               "1004":{
+                  "#name":"field \"Script\"",
+                  "customproperties":{
+                     "cellFormatting":false
+                  },
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "borderWidth":1,
+                     "fixedLineHeight":false,
+                     "id":1004,
+                     "layer":2,
+                     "name":"Script",
+                     "rect":"435,45,1245,584",
+                     "scrollbarWidth":12,
+                     "style":"scrolling",
+                     "textFont":"Source Code Pro",
+                     "threeD":false,
+                     "vScrollbar":true
+                  }
+               },
+               "1006":{
+                  "#name":"button \"Open Stack\"",
+                  "properties":{
+                     "id":1006,
+                     "layer":3,
+                     "name":"Open Stack",
+                     "rect":"18,8,100,31",
+                     "traversalOn":false
+                  }
+               },
+               "1007":{
+                  "#name":"button \"Save Stack\"",
+                  "properties":{
+                     "id":1007,
+                     "layer":4,
+                     "name":"Save Stack",
+                     "rect":"124,8,206,31",
+                     "traversalOn":false
+                  }
+               },
+               "1008":{
+                  "#name":"button \"Update Script\"",
+                  "properties":{
+                     "disabled":true,
+                     "id":1008,
+                     "layer":5,
+                     "name":"Update Script",
+                     "rect":"435,8,539,31",
+                     "toolTip":"Update the script in the stack",
+                     "traversalOn":false
+                  }
+               },
+               "1009":{
+                  "#name":"field \"Stack\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "id":1009,
+                     "layer":6,
+                     "name":"Stack",
+                     "rect":"18,45,391,66"
+                  }
+               },
+               "1010":{
+                  "#name":"button \"Do\"",
+                  "properties":{
+                     "id":1010,
+                     "layer":7,
+                     "name":"Do",
+                     "rect":"440,594,489,617",
+                     "traversalOn":false
+                  }
+               },
+               "1011":{
+                  "#name":"field \"Command\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "id":1011,
+                     "layer":8,
+                     "name":"Command",
+                     "rect":"498,595,1242,656"
+                  }
+               },
+               "1012":{
+                  "#name":"field \"Version\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "id":1012,
+                     "layer":9,
+                     "name":"Version",
+                     "rect":"291,8,391,29"
+                  }
+               },
+               "1013":{
+                  "#name":"field \"Version Label\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Version:</p>",
+                     "id":1013,
+                     "layer":10,
+                     "lockText":true,
+                     "name":"Version Label",
+                     "opaque":false,
+                     "rect":"231,8,291,29",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"right",
+                     "traversalOn":false
+                  }
+               },
+               "1014":{
+                  "#name":"button \"Clear\"",
+                  "properties":{
+                     "id":1014,
+                     "layer":11,
+                     "name":"Clear",
+                     "rect":"1163,8,1245,31",
+                     "traversalOn":false
+                  }
+               },
+               "1015":{
+                  "#name":"field \"Obj Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Obj:</p>",
+                     "id":1015,
+                     "layer":12,
+                     "lockText":true,
+                     "name":"Obj Label Field",
+                     "opaque":false,
+                     "rect":"18,593,60,614",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"right",
+                     "traversalOn":false
+                  }
+               },
+               "1016":{
+                  "#name":"field \"Val Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>Val:</p>",
+                     "id":1016,
+                     "layer":13,
+                     "lockText":true,
+                     "name":"Val Label Field",
+                     "opaque":false,
+                     "rect":"17,620,59,641",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"right",
+                     "traversalOn":false
+                  }
+               },
+               "1017":{
+                  "#name":"field \"Object\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "id":1017,
+                     "layer":14,
+                     "name":"Object",
+                     "rect":"60,595,389,616"
+                  }
+               },
+               "1018":{
+                  "#name":"field \"Value\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "id":1018,
+                     "layer":15,
+                     "name":"Value",
+                     "rect":"61,622,390,643"
+                  }
+               }
+            },
+            "properties":{
+               "id":1002
+            }
+         }
+      },
+      "custompropertysets":{
+         "cRevStandaloneSettings":{
+            "CopyReferencedFiles":false,
+            "MacOS,creator":"????",
+            "MacOS,documentType":"",
+            "MacOS,longVersion":"SSE 1.0.0.0",
+            "MacOS,shortVersion":"1.0.0.0",
+            "MacOSX arm64":true,
+            "MacOSX x86-64":false,
+            "OSX,copyright":"2026  All rights reserved worldwide",
+            "OSX,documentExtension":"",
+            "OSX,documentType":"",
+            "OSX,identifier":"com.milby7.sse",
+            "OSX,info":"SSE Version 1.0.0.0",
+            "OSX,longVersion":"SSE 1.0.0.0",
+            "OSX,name":"SSE",
+            "OSX,shortVersion":"1.0.0.0",
+            "OSX,signature":"????",
+            "ReferencedFilesDestination":"Referenced Files",
+            "UNIX,colorChooser":true,
+            "UNIX,fileSelector":true,
+            "UNIX,pageSetup":true,
+            "UNIX,printerChooser":true,
+            "Windows,FileDescription":"SSE 1.0.0.0 for Windows",
+            "Windows,LegalCopyright":"2026  All rights reserved worldwide",
+            "Windows,ProductName":"SSE",
+            "Windows,companyname":"",
+            "Windows,copyright":"2026  All rights reserved worldwide",
+            "Windows,documenticonFile":"/Applications/LiveCode 11.0.0.app/Contents/Tools/Runtime/Windows/x86-32/Support/Sample Icons/genericdoc.ico",
+            "Windows,fileversion1":1,
+            "Windows,fileversion2":0,
+            "Windows,fileversion3":0,
+            "Windows,fileversion4":0,
+            "Windows,iconFile":"/Applications/LiveCode 11.0.0.app/Contents/Tools/Runtime/Windows/x86-32/Support/Sample Icons/genericapp.ico",
+            "Windows,productversion1":1,
+            "Windows,productversion2":0,
+            "Windows,productversion3":0,
+            "Windows,productversion4":0,
+            "android,billingProvider":"Google",
+            "answerDialog":true,
+            "askDialog":true,
+            "automaticallyBuildInDefaultFolder":true,
+            "cursors":false,
+            "defaultBuildFolder":"/Users/milby/Desktop",
+            "files":"/Users/milby/Developer/HyperXTalk/ide/Toolset/resources/supporting_files/fonts/SourceCodePro-Regular.ttf",
+            "inclusions":"search",
+            "ios,ipad intial orientations":"Portrait",
+            "name":"SSE",
+            "scriptLibraries":""
+         }
+      },
+      "longID":"stack \"SSE\"",
+      "properties":{
+         "fileName":"SSE.livecode",
+         "id":1018,
+         "name":"SSE",
+         "rect":"194,155,1457,820",
+         "title":"Simple Stack Editor"
+      },
+      "sharedGroupIDs":""
+   }
+}

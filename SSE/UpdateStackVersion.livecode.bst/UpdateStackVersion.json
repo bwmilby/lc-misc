@@ -1,0 +1,156 @@
+{
+   "#mainstack":"UpdateStackVersion",
+   "UpdateStackVersion":{
+      "#name":"stack \"UpdateStackVersion\"",
+      "#substacks":"",
+      "backgroundIDs":"",
+      "cardIDs":1002,
+      "childcontrols":{
+         "1002":{
+            "#name":"card id 1002",
+            "childcontrols":{
+               "1003":{
+                  "#name":"button \"Get Stack\"",
+                  "properties":{
+                     "id":1003,
+                     "layer":1,
+                     "name":"Get Stack",
+                     "rect":"31,23,113,46",
+                     "text":7.0,
+                     "traversalOn":false
+                  }
+               },
+               "1004":{
+                  "#name":"field \"fldStackPath\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>/Users/milby/Developer/flc7/_bst/bst7.livecode</p>",
+                     "id":1004,
+                     "layer":2,
+                     "name":"fldStackPath",
+                     "rect":"29,64,373,85"
+                  }
+               },
+               "1005":{
+                  "#name":"field \"Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>stackFileVersion:</p>",
+                     "id":1005,
+                     "layer":3,
+                     "lockText":true,
+                     "name":"Label Field",
+                     "opaque":false,
+                     "rect":"14,108,159,129",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"right",
+                     "traversalOn":false
+                  }
+               },
+               "1006":{
+                  "#name":"field \"fldStackFileVersion\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>REVO7000</p>",
+                     "id":1006,
+                     "layer":4,
+                     "name":"fldStackFileVersion",
+                     "rect":"180,108,280,129"
+                  }
+               },
+               "1007":{
+                  "#name":"field \"Label Field\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "autoHilite":false,
+                     "dontWrap":true,
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>minStackFileVersion:</p>",
+                     "id":1007,
+                     "layer":5,
+                     "lockText":true,
+                     "name":"Label Field",
+                     "opaque":false,
+                     "rect":"13,142,159,163",
+                     "sharedText":true,
+                     "showBorder":false,
+                     "style":"transparent",
+                     "textAlign":"right",
+                     "traversalOn":false
+                  }
+               },
+               "1008":{
+                  "#name":"field \"fldMinStackFileVersion\"",
+                  "custompropertysets":{
+                     "cRevTable":{
+                        "cellEdit":false,
+                        "cellFormat":false,
+                        "maxColumnCount":""
+                     }
+                  },
+                  "properties":{
+                     "fixedLineHeight":false,
+                     "htmlText":"<p>7.0</p>",
+                     "id":1008,
+                     "layer":6,
+                     "name":"fldMinStackFileVersion",
+                     "rect":"180,143,280,164"
+                  }
+               },
+               "1009":{
+                  "#name":"button \"SaveAs Version 7\"",
+                  "properties":{
+                     "id":1009,
+                     "layer":7,
+                     "name":"SaveAs Version 7",
+                     "rect":"29,186,164,209",
+                     "traversalOn":false
+                  }
+               }
+            },
+            "properties":{
+               "id":1002
+            }
+         }
+      },
+      "longID":"stack \"UpdateStackVersion\"",
+      "properties":{
+         "fileName":"UpdateStackVersion.livecode",
+         "id":1009,
+         "name":"UpdateStackVersion",
+         "rect":"199,120,599,520"
+      },
+      "sharedGroupIDs":""
+   }
+}
