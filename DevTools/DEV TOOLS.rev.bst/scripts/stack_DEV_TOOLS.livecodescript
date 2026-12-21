@@ -3,29 +3,7 @@ Script "stack_DEV_TOOLS"
 /*
 # Name: stack "DEV TOOLS"
 # ID:   stack "DEV TOOLS"
-# Hash: gU/14egCUGC0gDcQZ9lRTA==
-*/
-
-
-//>CONSTANTS
-constant kCC_AlphabetizeHandlers = "false"
-constant kCC_CommentOrganizationMode = "compact"
-constant kCC_EnforceNamingRules = "true"
-constant kCC_HandlerSpacing = 2
-constant kCC_MaxCharsPerVarLine = 60
-constant kCC_RemoveOptionalDeclarations = "true"
-constant kCC_RemoveUnusedDeclarations = "true"
-constant kCC_RescopeConstants = "true"
-constant kCC_RescopeGlobals = "true"
-constant kCC_RescopeScriptLocals = "true"
-constant kCC_TidyCode = "true"
-constant kCC_ZapGremlins = "true"
-
-/*
-Clean stack for LiveCode developers
-
-1. Delete all red buttons
-
+# Hash: mIfEH7vv0HAoQVbrtOjfCg==
 */
 
 
@@ -39,7 +17,7 @@ LIVECODE
 - Clear message box history
 - Upper case everything in clipboard
 - Toggle 'hidePalette' property
-- Support for script editor dark themes. You manually set the dark colors in script editor preferences. Select 'default' for colorization. This changes the font colors in script editor to work with dark backgrounds. Supports the differences between LC 8/9 in terms of how the handler list is generated. 
+- Support for script editor dark themes. You manually set the dark colors in script editor preferences. Select 'default' for colorization. This changes the font colors in script editor to work with dark backgrounds. Supports the differences between LC 8/9 in terms of how the handler list is generated.
 - Various keyboard shortcuts for:
 -   toggling pointer/browse tool (ctrl - tab)
 -   hide/show handler list in script editor (ctrl - +)
@@ -71,15 +49,33 @@ CONTROL DETAILS
 - Other useful details about the control are listed as well like: id, layer, lock, autoHilite, width, height, top/left/right,bottom
 
 OTHER THINGS
-- If you poke around, you will find other nuggets in there that may/not be useful to you. Those listed above are used regularly. 
+- If you poke around, you will find other nuggets in there that may/not be useful to you. Those listed above are used regularly.
 */
+
+
+
+
+//>CONSTANTS
+constant kCC_AlphabetizeHandlers = "false"
+constant kCC_CommentOrganizationMode = "compact"
+constant kCC_EnforceNamingRules = "true"
+constant kCC_HandlerSpacing = 2
+constant kCC_MaxCharsPerVarLine = 60
+constant kCC_RemoveOptionalDeclarations = "true"
+constant kCC_RemoveUnusedDeclarations = "true"
+constant kCC_RescopeConstants = "true"
+constant kCC_RescopeGlobals = "true"
+constant kCC_RescopeScriptLocals = "true"
+constant kCC_TidyCode = "true"
+constant kCC_ZapGremlins = "true"
+
 
 
 private function ____CODE_FORMATTING
 end ____CODE_FORMATTING
 command cdt_FastIndent
    local tHandlerList, tOffset, tProgressSoFar
-   
+   --
    if not(exists(fld "script" of grp "editor" of cd "main" of stack "revNewScriptEditor 1")) then exit cdt_FastIndent
    
    lock screen
@@ -109,7 +105,7 @@ private function ____CODE_CLEAN_FRONT_END
 end ____CODE_CLEAN_FRONT_END
 command cdt_CleanCode pSource
    local tCurrentlyEditing, tData
-   
+   --
    //     DISCLAIMERS:
    //     1) ALL GLOBAL DECLARATIONS WILL BE MOVED TO THE TOP OF THE SCRIPT
    //     2) ALL CONSTANT DECLARATIONS WILL BE MOVED TO THE TOP OF THE SCRIPT
@@ -429,9 +425,9 @@ end GNULICENSE
 
 function cdt_CleanCode pCode
    local tAppearanceOrder, tCommentEnd, tCommentsA, tCommentStart
-   local tDefinitionList, tHandlerList, tHumanCodeA, tLineOffset
-   local tMachineCodeA, tPadding, tParamBlock
-   
+   local tDefinitionList, tHandlerList, tHumanCodeA, tKeepBlankLine
+   local tLineOffset, tMachineCodeA, tPadding, tParamBlock
+   --
    //###################################################
    // INPUT: pCode, A COMPLETE COPY OF A LIVECODE SCRIPT
    //OUTPUT: A CLEANED AND LINTED VERSION OF THAT SCRIPT
@@ -592,9 +588,15 @@ function cdt_CleanCode pCode
          end if
          if tCommentEnd is empty then put the num of lines of pCode + 1 into tCommentEnd
          put empty into tCommentsA[tCurrentLine]
+         put false into tKeepBlankLine
          repeat while tCommentStart < tCommentEnd
-            if line tCommentStart of pCode is not empty then \
-                  put line tCommentStart of pCode & lf after tCommentsA[tCurrentLine]
+            if line tCommentStart of pCode is not empty then
+               put line tCommentStart of pCode & lf after tCommentsA[tCurrentLine]
+               put true into tKeepBlankLine
+            else if tKeepBlankLine then
+               put lf after tCommentsA[tCurrentLine]
+               put false into tKeepBlankLine
+            end if
             add 1 to tCommentStart
          end repeat
          delete char -1 of tCommentsA[tCurrentLine]
@@ -615,7 +617,7 @@ function cdt_CleanCode pCode
    _reassembleCode tMachineCodeA, tHumanCodeA, tCommentsA, tHandlerList
    _tidyCode tHumanCodeA
    
-   return tHumanCodeA     
+   return tHumanCodeA
 end cdt_CleanCode
 
 
@@ -624,7 +626,7 @@ private function ____HELPERS
 end ____HELPERS
 private command _zapGremlins @rCode
    local tCleanCode, tCleanLine
-   
+   --
    if not kCC_ZapGremlins then exit _zapGremlins
    
    repeat for each line tLineData in rCode
@@ -641,13 +643,13 @@ end _zapGremlins
 
 
 private command _buildMachineCode @rHumanCode, @rMachineCodeA
-   local tCharCursor, tCharTotal, tCurrentHandler, tDefinitionLine
+   local tCharCursor, tCharTotal, tCR, tCurrentHandler, tDefinitionLine
    local tEndingChar, tExpectingVariable, tFinishedWord, tHandlerType
    local tInBlockComment, tInDeclaration, tInDefinition, tInLineComment
    local tInString, tLastChar, tLastWord, tLineWordNumber, tNewLine
    local tNextChar, tNextWord, tRawLineNumber, tThisChar, tThisWord
-   local tTrailingChar, tCR
-   
+   local tTrailingChar
+   --
    put numToCodepoint(13) into tCR -- define actual CR character
    
    put the num of chars of rHumanCode into tCharTotal
@@ -910,7 +912,7 @@ end _buildMachineCode
 
 private function _orderedHandlerList @rMachineCodeA
    local tHandlerList, tNewHandlerList
-   
+   --
    if kCC_AlphabetizeHandlers then
       //ALPHABETIC HANDLER LIST
       put the keys of rMachineCodeA into tHandlerList
@@ -936,7 +938,7 @@ end _orderedHandlerList
 
 private function _encodeDefinitionList pList
    local tInString, tNewList
-   
+   --
    //CAN'T BE MADE INTO @REFERENCE - ACCESSES SUBKEYS INSIDE ARRAYS
    
    put false into tInString
@@ -966,7 +968,7 @@ end _encodeDefinitionList
 private command _buildDeclarationBlocks @rMachineCodeA, pHandlerList
    local tCollapsedVars, tDeclarationBlock, tIndentLevel, tWithoutValues
    local tWithValues
-   
+   --
    //FETCH INDENTATION PREFERENCE IF POSSIBLE
    try
       put the customKeys of stack "revPreferences" into tIndentLevel
@@ -1071,8 +1073,9 @@ end _buildDeclarationBlocks
 
 
 private command _reassembleCode @rMachineCodeA, @rHumanCodeA, @rCommentsA, pHandlerList
-   local tCurrentOrder, tLastHandler, tNewHumanCode, tSpacer, tLineAfterDefinition, tLine, tComment
-   
+   local tComment, tCurrentOrder, tLastHandler, tLine, tLineAfterDefinition
+   local tNewHumanCode, tSpacer
+   --
    repeat kCC_HandlerSpacing
       put lf after tSpacer //BUILD THE SPACER ONLY ONCE
    end repeat
@@ -1139,7 +1142,7 @@ end _reassembleCode
 
 private command _tidyCode @rCode
    local tCurrentLine, tLineData, tNewCode
-   
+   --
    if not kCC_TidyCode then exit _tidyCode //NOT REQUESTED
    put empty into tNewCode //FASTER TO BUILD A NEW VAR THAN TO WORK IN-PLACE
    put 0 into tCurrentLine

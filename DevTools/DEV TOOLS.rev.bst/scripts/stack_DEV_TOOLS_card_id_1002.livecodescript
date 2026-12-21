@@ -3,7 +3,7 @@ Script "stack_DEV_TOOLS_card_id_1002"
 /*
 # Name: card "development tools" of stack "DEV TOOLS"
 # ID:   card id 1002 of stack "DEV TOOLS"
-# Hash: WsILVTuSsIwTIVkJ7ySqOQ==
+# Hash: 1PbDEsp6xZ+AyoKFYLLwvA==
 */
 
 
@@ -74,6 +74,12 @@ on openCard
    
    insert the script of fld "id output" into front
 end openCard
+
+
+on saveStackRequest
+   put empty into field "id output"
+   pass saveStackRequest
+end saveStackRequest
 
 
 on toggleHandlerList
