@@ -3,7 +3,7 @@ Script "stack_DEV_TOOLS_card_id_1002"
 /*
 # Name: card "development tools" of stack "DEV TOOLS"
 # ID:   card id 1002 of stack "DEV TOOLS"
-# Hash: Y4l+9mRUX572Y5r4PQQT9Q==
+# Hash: WsILVTuSsIwTIVkJ7ySqOQ==
 */
 
 
@@ -43,7 +43,7 @@ on preOpenCard
          break
    end switch
    
-   set the left of stack "revMenubar" to 0
+   --set the left of stack "revMenubar" to 0
    set the decorations of stack "dev tools" to empty
    set the style of stack "dev tools" to "palette"
    set the width of this stack to the width of stack "revMenubar" + sWidthOffset
@@ -58,7 +58,8 @@ on updateStackLocation
    -- Use this line to put beside menu bar
    --set the topLeft of this stack to (the right of stack "revMenubar"),(the top of stack "revMenubar")
    -- Use this line to put under menu bar
-   set the topLeft of this stack to 0,(the bottom of stack "revMenubar") - sTopOffset
+   set the topLeft of this stack to (the left of stack "revMenubar"),\
+         (the bottom of stack "revMenubar") - sTopOffset
 end updateStackLocation
 
 
