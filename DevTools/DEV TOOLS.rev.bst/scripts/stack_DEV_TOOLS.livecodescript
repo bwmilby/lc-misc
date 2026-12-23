@@ -3,7 +3,7 @@ Script "stack_DEV_TOOLS"
 /*
 # Name: stack "DEV TOOLS"
 # ID:   stack "DEV TOOLS"
-# Hash: mIfEH7vv0HAoQVbrtOjfCg==
+# Hash: bb+KLE7Z/eydADp7jQaPuw==
 */
 
 
@@ -599,8 +599,10 @@ function cdt_CleanCode pCode
             end if
             add 1 to tCommentStart
          end repeat
-         delete char -1 of tCommentsA[tCurrentLine]
          if tCurrentLine is 1 then filter tCommentsA[tCurrentLine] without "[/][/][>]*" //REMOVE CLEANER-EMBEDDED COMMENTS
+         repeat while char -1 of tCommentsA[tCurrentLine] is lf
+            delete char -1 of tCommentsA[tCurrentLine]
+         end repeat
       end repeat
    end if
    
