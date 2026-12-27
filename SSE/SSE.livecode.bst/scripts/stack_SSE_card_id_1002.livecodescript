@@ -3,7 +3,7 @@ Script "stack_SSE_card_id_1002"
 /*
 # Name: card id 1002 of stack "SSE"
 # ID:   card id 1002 of stack "SSE"
-# Hash: oBISza1G/sptGb1e2RCMYA==
+# Hash: s1jMLWXvscCzC2OcrIhYiQ==
 */
 
 
@@ -156,7 +156,7 @@ command getChildControlData \
       put _longName(tControlLongID, pObjectLongName) into tControlLongName
       getUniqueProps tControlLongID, xDataA, pAddress
       getPropertySets tControlLongID, xDataA, pAddress
-      getChildControlData pStackName, xDataA, tControlLongID, tControlLongName, pAddress, pPath
+      getChildControlData pStackName, xDataA, tControlLongID, tControlLongName, pAddress
    end repeat
 end getChildControlData
 
