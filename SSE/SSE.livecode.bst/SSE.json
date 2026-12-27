@@ -292,13 +292,21 @@
          }
       },
       "custompropertysets":{
+         "bstSettings":{
+            "ExportPath":"",
+            "SkipKeys":"",
+            "SkipSets":""
+         },
          "cRevStandaloneSettings":{
             "CopyReferencedFiles":false,
+            "Linux":false,
             "MacOS,creator":"????",
             "MacOS,documentType":"",
             "MacOS,longVersion":"SSE 1.0.0.0",
             "MacOS,shortVersion":"1.0.0.0",
             "MacOSX arm64":true,
+            "MacOSX x64-ARM64":true,
+            "MacOSX x86-32":false,
             "MacOSX x86-64":false,
             "OSX,copyright":"2026  All rights reserved worldwide",
             "OSX,documentExtension":"",
@@ -314,6 +322,7 @@
             "UNIX,fileSelector":true,
             "UNIX,pageSetup":true,
             "UNIX,printerChooser":true,
+            "Windows":false,
             "Windows,FileDescription":"SSE 1.0.0.0 for Windows",
             "Windows,LegalCopyright":"2026  All rights reserved worldwide",
             "Windows,ProductName":"SSE",
@@ -347,7 +356,7 @@
          "fileName":"SSE.livecode",
          "id":1018,
          "name":"SSE",
-         "rect":"194,155,1457,820",
+         "rect":"152,151,1415,816",
          "title":"Simple Stack Editor"
       },
       "sharedGroupIDs":""
