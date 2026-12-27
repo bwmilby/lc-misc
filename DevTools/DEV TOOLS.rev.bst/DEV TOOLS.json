@@ -28,6 +28,7 @@
                      "id":1005,
                      "label":"OXT",
                      "layer":1,
+                     "menuHistory":6,
                      "menuMode":"pulldown",
                      "name":"LC",
                      "rect":"3,2,40,19",
@@ -462,6 +463,11 @@
          "passwword":""
       },
       "custompropertysets":{
+         "bstSettings":{
+            "ExportPath":"",
+            "SkipKeys":"",
+            "SkipSets":""
+         },
          "cREVLoadInfo":{
             "inMenu":true,
             "load":"startup",
